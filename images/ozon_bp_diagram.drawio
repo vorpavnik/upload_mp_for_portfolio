@@ -1,0 +1,103 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.9 Chrome/134.0.6998.205 Electron/35.4.0 Safari/537.36" version="27.0.9">
+  <diagram name="Страница — 1" id="UdqB5NeeRHLECxHMw19h">
+    <mxGraphModel dx="910" dy="1400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-1" target="nXoK-5lFyR-EfX4N5W6j-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-1" value="1. Проверка времени, запуск если 8:00." style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-2" target="nXoK-5lFyR-EfX4N5W6j-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-2" value="2. Запрос к OzonAPI для получения списка отправлений со статусом &quot;awaiting_packaging&quot;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="20" width="120" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-4" target="nXoK-5lFyR-EfX4N5W6j-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-4" value="3. Обработка полученных отправлений: проверка дат, сборка списка номеров отправлений, изменение статуса отправлений на &quot;awaiting_deliver&quot;." style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="400" width="120" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-6" target="nXoK-5lFyR-EfX4N5W6j-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-6" value="4. Формирование данных для создания заказов на МойСклад для двух складов" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="20" width="120" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-8" target="nXoK-5lFyR-EfX4N5W6j-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-8" value="5. Обновление цены из локальной базы данных на актуальную" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="30" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-10" target="nXoK-5lFyR-EfX4N5W6j-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-10" value="6. Создание заказа, отправка на МойСклад" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-12" target="nXoK-5lFyR-EfX4N5W6j-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-12" value="7. Для товаров из заказа на МойСклад формируются этикетки через OzonAPI для каждого склада" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="175" width="120" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-14" target="nXoK-5lFyR-EfX4N5W6j-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-14" value="8. Отправление этикеток на электронную почту" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-16" target="nXoK-5lFyR-EfX4N5W6j-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-16" value="9. Формирование акта приема-передачи через OzonAPI для каждого склада" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="185" width="120" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-19" target="nXoK-5lFyR-EfX4N5W6j-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-19" value="10. Формирование штрих-кода акта приема-передачи через OzonAPI для каждого склада" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry y="185" width="120" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-21" target="nXoK-5lFyR-EfX4N5W6j-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-21" value="11. Отправка штрих-кодов для каждого склада на электронную почту" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry y="340" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-23" target="nXoK-5lFyR-EfX4N5W6j-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-23" value="12. Получение PDF версии актов приема-передачи для каждого склада" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="340" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-25" target="nXoK-5lFyR-EfX4N5W6j-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-25" value="13. Отправка PDF файла для каждого склада на электронную почту" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="340" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-27" target="nXoK-5lFyR-EfX4N5W6j-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-27" value="14. Создание перемещения для каждого заказа, привязка перемещения к заказу" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="330" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nXoK-5lFyR-EfX4N5W6j-29" target="nXoK-5lFyR-EfX4N5W6j-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-29" value="15. Отправка отсутствующих позиций на складе на электронную почту" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="335" width="120" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="nXoK-5lFyR-EfX4N5W6j-32" value="16. Изменение статуса заказов на &quot;Перемещен&quot;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="790" y="350" width="130" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

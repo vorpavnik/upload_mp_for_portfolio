@@ -1,0 +1,64 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.swp
+*.swo
+*.swn
+*.bak
+*.temp
+
+# Временные и вспомогательные файлы Python
+*.py[cod]
+*.py.*
+*$py.class
+__pycache__/
+
+# SQL-файлы
+*.sql
+
+# Тесты и старые версии
+*_test.py
+*_old.py
+olds/
+*/olds/
+
+# Файлы IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+
+# Библиотеки и зависимости
+/build/
+/dist/
+*.egg-info/
+
+# Файлы данных и медиа, если не нужны в репе
+*.png
+*.pdf
+*.txt
+*.xlsx
+*.csv
+*.xls
+!/requirements.txt
+!scripts/**/requirements.txt
+# Специфичные папки, если они лишние
+sender/
+scripts/*/sender/
+
+# Git swap-файлы
+*.sw?
+
